@@ -1,0 +1,1 @@
+console.log("Safety Buddy JS backend is running 🚀");
