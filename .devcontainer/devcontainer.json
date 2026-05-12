@@ -1,8 +1,24 @@
 {
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
-  "features": {
-    "ghcr.io/devcontainers/features/node:1": {
-      "version": "lts"
+  "name": "Node.js",
+
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:0-20",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "vscode-icons-team.vscode-icons",
+        "wayou.vscode-todo-highlight"
+      ],
+      "settings": {
+        "editor.fontSize": 18,
+        "terminal.integrated.fontSize": 14,
+        "editor.wordWrap": "on"
+      }
     }
-  }
+  },
+
+  "forwardPorts": [3000],
+
+  "postCreateCommand": "npm install"
 }
